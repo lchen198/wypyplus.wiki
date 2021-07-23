@@ -1,7 +1,7 @@
 # Welcome to the wypyplus wiki!
 
 
-## How to add a password authentication? 
+## How to add password authentication in Python 2? 
 
 You can use the following script instead of launching CGIHTTPServer from command line.
 
