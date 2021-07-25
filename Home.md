@@ -10,7 +10,7 @@ Usage:
 
 
 ``` Python
-#!/usr/bin/python
+#!/usr/bin/env python2
 import BaseHTTPServer
 from CGIHTTPServer import CGIHTTPRequestHandler
 import sys
